@@ -1,0 +1,39 @@
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Build output
+target/
+build/
+dist/
+node_modules/
+
+# Logs
+*.log
+logs/
+nohup.out
+
+# Docker
+.env
+.env.development
+*.pid
+*.sock
+docker-compose.override.yml
+data/
+tmp/
+
+# Spring Boot
+application-*.yml
+application-*.properties
+
+# AWS
+*.pem
+*.key
+*.crt
+.aws/
+.s3config/
+
+# 기타
+*.iml
